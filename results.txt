@@ -1,0 +1,21 @@
+Customer Churn Prediction - Results
+===================================
+Sample/demo project on a synthetic telecom dataset (seed = 42).
+Dataset: 2000 customers | Train/test split: 80/20 (test = 400 rows)
+Churn rate in full dataset: 24.8%
+
+Model comparison (test set):
+  Logistic Regression  accuracy=0.8975  precision=0.8372  recall=0.7273  F1=0.7784
+  Random Forest        accuracy=0.8475  precision=0.7568  recall=0.5657  F1=0.6474
+
+Best model: Logistic Regression (selected by F1 score)
+  Accuracy : 0.8975
+  Precision: 0.8372
+  Recall   : 0.7273
+  F1 score : 0.7784
+
+Confusion matrix (best model, test set):
+  True negatives : 287
+  False positives: 14
+  False negatives: 27
+  True positives : 72
